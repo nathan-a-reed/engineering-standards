@@ -28,7 +28,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        repository: [aws-foundation, nasa-rag, outage-atlas, portfolio-site]
+        repository: [aws-foundation, nasa-rag, outage-atlas, personal-mcp, portfolio-site]
     steps:
       - name: Check out engineering-standards
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

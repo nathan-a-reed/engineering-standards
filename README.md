@@ -10,6 +10,7 @@ Shared engineering standards and repository templates for every `nathan-a-reed` 
 | `portfolio-site` (planned) | `nathanreed.dev`: background, experience, and projects | GitHub Actions |
 | `outage-atlas` | AI agent application | To be decided |
 | `nasa-rag` | Question answering over NASA documentation with Amazon Bedrock | AWS CodePipeline (CDK Pipelines) |
+| `personal-mcp` | Remote MCP server with exact, versioned memory and section-level Confluence editing | GitHub Actions |
 
 ## Contents
 
