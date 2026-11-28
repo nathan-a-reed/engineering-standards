@@ -64,6 +64,6 @@ Import `rulesets/main.json` (Settings → Rules → Rulesets → New ruleset →
 | Environment | Protection | Variables |
 |---|---|---|
 | `test` | Deploy from `main` only | `AWS_ACCOUNT_ID`, `AWS_DEPLOY_ROLE_ARN` |
-| `prod` | Deploy from `main` only; required reviewer | `AWS_ACCOUNT_ID`, `AWS_DEPLOY_ROLE_ARN` |
+| `prod` | Deploy from `main` only; deploys are started manually | `AWS_ACCOUNT_ID`, `AWS_DEPLOY_ROLE_ARN` |
 
-Leave "Prevent self-review" off while there is a single maintainer, and do not allow administrators to bypass protection rules.
+Neither environment needs a required reviewer: starting the prod deploy workflow is the deliberate step. Do not allow administrators to bypass protection rules.
