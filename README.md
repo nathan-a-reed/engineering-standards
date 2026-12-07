@@ -12,6 +12,7 @@ Shared engineering standards and repository templates for every `nathan-a-reed` 
 | `nasa-rag` | Question answering over NASA documentation with Amazon Bedrock | AWS CodePipeline (CDK Pipelines) |
 | `personal-mcp` | Remote MCP server with exact, versioned memory and section-level Confluence editing | GitHub Actions |
 | `chat-widget` | Voice chat widget for the portfolio site, built on Amazon Nova 2 Sonic and AgentCore Runtime | GitHub Actions |
+| `pixel-machines` | To be decided | GitHub Actions |
 
 ## Contents
 
